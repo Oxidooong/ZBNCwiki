@@ -3,6 +3,7 @@
 基于开源静态文档框架 [**Zensical**](https://zensical.org/) 搭建的文档站点。内容以 Markdown 编写，支持本地预览，并通过 GitHub Actions 自动部署到 GitHub Pages。
 
 > 本项目使用了 Zensical 开源软件，Zensical 由其原作者及社区维护。更多介绍、配置说明与官方文档请访问官网：<https://zensical.org/>
+> 适配大数据专业课程实训内容
 
 ## 目录结构
 
