@@ -26,6 +26,7 @@
     [:octicons-arrow-right-24: 学习与教务](study/index.md)
 
 -   :material-bed:{ .lg .middle } **我要生活**
+-   *补充：校园食堂早7点晚9点开放
 
     ---
 
